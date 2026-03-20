@@ -223,7 +223,7 @@ sns.heatmap(corr_top, cmap="coolwarm", center=0, annot=False)
 
 
 The heatmap confirmed several product clusters with positive correlation — most notably the rebar/wire group and the cement/sand/aggregate group — giving confidence that the Apriori algorithm would find meaningful patterns.
-<img src="Images/heatmap1.png" width="700">
+
 ---
 
 ### 2. Revenue vs Profit Over Time — Understanding the margin reality
